@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <TargetFramework>net11.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+      <UserSecretsId>a14a65bb-e4b4-48b0-946d-98bef7bf8ff2</UserSecretsId>
+  </PropertyGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Dapper" Version="2.1.100" />
+      <PackageReference Include="Microsoft.Data.SqlClient" Version="8.0.0" />
+    </ItemGroup>
+
+</Project>
